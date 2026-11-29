@@ -1,0 +1,6 @@
+{
+  "name": "berSyamaBahagia Wedding Planner Dashboard",
+  "description": "Dashboard perencanaan pernikahan editorial untuk 350 pax Pemberkatan Katedral Santo Petrus Bandung dan 100 pax Intimate Reception dengan kontrol anggaran Rp100 juta dan SOP Tim WO.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
